@@ -92,7 +92,7 @@ export default function Home() {
               <figcaption id="diagram-caption">The page asks. The browser gets permission. The model sends back a result.</figcaption>
             </figure>
             <div className="principles-grid">{principles.map((principle, index) => <article className="principle" key={principle.title}><span className="principle-index">0{index + 1}</span><h3>{principle.title}</h3><p>{principle.body}</p></article>)}</div>
-            <div className="status-note"><span className="mono-label">DRAFT FOR DISCUSSION</span><p>The proposal is still moving. Model ID governance, compatibility, and whether these capabilities should extend the Prompt API are open questions. <TrackedLink href={DISCUSSION_URL} eventName="comment_link_click" location="principles">The WICG proposal is open for comments.</TrackedLink></p></div>
+            <div className="status-note"><span className="mono-label">DRAFT FOR DISCUSSION</span><p>The Web Models API is in beta. Its methods, options, and results can change before the API becomes stable. The proposal is still moving. Model ID governance, compatibility, and whether these capabilities should extend the Prompt API are open questions. <TrackedLink href={DISCUSSION_URL} eventName="comment_link_click" location="principles">The WICG proposal is open for comments.</TrackedLink></p></div>
           </div>
         </section>
 
